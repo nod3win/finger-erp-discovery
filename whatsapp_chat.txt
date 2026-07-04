@@ -1,0 +1,207 @@
+[25/02/2025, 14:44:32] Omer: Happy birthday 🎊🎈🎁🎂🎉. May God keep blessing you
+[25/02/2025, 19:34:14] Festimos: Thanks 🙌
+[26/09/2025, 22:49:42] Omer: Ça va man?
+[27/09/2025, 21:32:46] Festimos: Hello Omer
+[27/09/2025, 21:32:52] Festimos: Ça va et toi même ?
+[27/09/2025, 21:56:32] Omer: Dieu fait grâce en tout cas
+[27/09/2025, 21:56:39] Omer: Ça se passe bien?
+[27/09/2025, 21:56:53] Omer: Tes études ?
+[27/09/2025, 21:57:12] Festimos: Oui oui très bien
+[27/09/2025, 21:57:34] Omer: Super
+[27/09/2025, 21:58:18] Festimos: Mes études aussi se passent bien, j’ai fait une première année en science informatique je l’ai passé sans souci (tout mes cours tous à de très bonne note) c’était très bien mais finalement j’ai pensé à faire de l’ingénieur de gestion en anglais ça s’appelle un bachelier en business engineering pour mieux me diversifier
+[27/09/2025, 22:00:34] Omer: Bonne décision.
+[27/09/2025, 22:01:01] Omer: Le mix informatique et business est très intéressant
+[27/09/2025, 22:01:07] Festimos: Merci beaucoup, je me disais bien aussi
+[27/09/2025, 22:01:13] Festimos: C’est exactement ce que je pensais
+[27/09/2025, 22:01:16] Festimos: Et de ton côté ?
+[27/09/2025, 22:01:36] Omer: Super bien, trop busy comme d’habitude
+[27/09/2025, 22:01:51] Festimos: ah ok, bon courage
+[27/09/2025, 22:02:01] Festimos: t'es à kinshasa ? lubumbashi ? aux états-unis ?
+[27/09/2025, 22:02:02] Omer: Merci 🙏
+[27/09/2025, 22:02:10] Omer: Kinshasa
+[27/09/2025, 22:02:12] Festimos: et avec finger, tu travailles sur quoi ?
+[27/09/2025, 22:02:14] Festimos: ah mais super
+[27/09/2025, 22:03:30] Omer: Je venais de lancer une application de gestion d’agence en douane dans le Katanga couplée avec le module principal de Compta
+[27/09/2025, 22:04:48] Omer: La, je m’apprête pour finaliser un module de gestion des resources humaines pour la Gecamines et 2 sociétés libanaises
+[27/09/2025, 22:05:06] Festimos: ah ok, mais c'est super ça
+[27/09/2025, 22:05:23] Festimos: tu fais toujours ton frontend en java ?
+[27/09/2025, 22:05:53] Festimos: en Thymeleaf
+[27/09/2025, 22:05:59] Omer: Exact
+[27/09/2025, 22:06:33] Festimos: super
+[27/09/2025, 22:06:34] Omer: Frontend web htmx / thymeleaf
+[27/09/2025, 22:06:46] Omer: Tu connais le htmx?
+[27/09/2025, 22:06:46] Festimos: oui oui, je vois
+[27/09/2025, 22:07:01] Festimos: c'est comme le jsx je pense
+[27/09/2025, 22:07:11] Festimos: de react, rendre dynamique le html sans javascript lour
+[27/09/2025, 22:07:16] Omer: Yeah.
+[27/09/2025, 22:07:17] Festimos: je n'ai jamais utilisé par contre
+[27/09/2025, 22:07:25] Omer: Exact
+[27/09/2025, 22:07:27] Festimos: super
+[27/09/2025, 22:09:09] Omer: Dernièrement j ai vu un projet électron.js d’un étudiant, je suis tombé amoureux de ça… je ne sais pas si je dois essayer ou pas ‎<This message was edited>
+[27/09/2025, 22:09:48] Festimos: electron.js c'est super, t'as des apis du desktop à travers node.js via un worker
+[27/09/2025, 22:10:00] Omer: Yeah
+[27/09/2025, 22:10:08] Omer: J ai trouvé ça trop sympa
+[27/09/2025, 22:10:41] Festimos: mais tu dois impérativement utiliser framework javascript en frontend (comme vue.js ou react) et bien séparer la logique back et front sinon le code peut très vite devenir moche et illisible dès que l'application a plus d'envergure
+[27/09/2025, 22:12:31] Omer: ReactJs reste un choix pour moi.. bien que j’avais commencé avec Vue.js
+[27/09/2025, 22:13:02] Festimos: ah mais oui je me rappelle, t'as finalement décidé de passer à react ? 😂
+[27/09/2025, 22:13:41] Omer: Yeah
+[27/09/2025, 22:13:50] Festimos: super
+[27/09/2025, 22:14:01] Omer: J avais meme fait un CRUD full
+[27/09/2025, 22:14:15] Festimos: super, avec spring en backend j'imagine ?
+[27/09/2025, 22:14:35] Festimos: et tu fais du typescript ou du javascript ?
+[27/09/2025, 22:14:39] Omer: Toujours Spring
+[27/09/2025, 22:15:02] Omer: C était typescript
+[27/09/2025, 22:15:37] Festimos: ah ok, super
+[27/09/2025, 22:15:48] Festimos: hey, mais t'aurais besoin d'un clavier en plus peut être sur finger ? pour développer un dashboard web ou un site vitrine ou un assistant à l'onboarding de tes clients ? ça me ferait une bonne expérience en plus aussi
+[27/09/2025, 22:17:04] Omer: Un assistant IA?
+[27/09/2025, 22:17:32] Festimos: oui, un assistant ia aussi pourrait très bien le faire
+[27/09/2025, 22:17:42] Festimos: (avec une interface forcément)
+[27/09/2025, 22:18:08] Festimos: je ne sais pas à quel use case tu penses, mais là tout de suite, je pense à des questions sur la solution finger, etc.
+[27/09/2025, 22:18:55] Omer: Le projet est d avoir un agent la sur lequel mon assistant devrait commencer à travailler dessus
+[27/09/2025, 22:19:39] Omer: L’objectif est d’avoir un agent ia qui servirait d’agent support pour les clients
+[27/09/2025, 22:20:10] Festimos: d'accord, je vois pour la partie support
+[27/09/2025, 22:20:34] Festimos: mais pas très bien pour la partie assistant, ton assistant fait quoi comme tâche qu'un agent ia pourrait aider à compléter ?
+[27/09/2025, 22:21:37] Omer: Il asssite le client dans l’utilisation de l’application, correction de fichier d upload…
+[27/09/2025, 22:22:02] Omer: Ton idée c’était quoi?
+[27/09/2025, 22:22:29] Festimos: ah ok, je vois
+[27/09/2025, 22:26:35] Festimos: mon idée là dessus c'était du côté client:
+- le client peut poser des questions à l'agent ia sur l'application, comment faire X ou Y actions
+- on peut pousser ça plus loin en donnant en connaissance et en contexte à l'IA les data du client, comme ça le client peut intéroger la base de donnée en chat ou en graphique de manière humaine (mais ça reste à voir, ça me semble sensible)
+- formater automatiquement les fichier à uploader afin qu'ils puissent rentrer dans les spécificité de l'encodage de finger
+
+et du côté de l'assistant:
+- même chose que le client pouvoir poser des questions à une ia qui connait tout du logiciel finger erp
+- et qui aide à remplir une potentiel paperasse que tu fais lors de l'onboard de tes clients
+[27/09/2025, 22:28:04] Omer: C’est la même idée en fait
+[27/09/2025, 22:28:43] Festimos: ah mais super
+[27/09/2025, 22:29:04] Festimos: on travaille dessus alors ?
+[27/09/2025, 22:30:00] Festimos: si on devait travailler dessus je pensais à une première phase où on fait juste un assistant qui sait répondre à des questions complexes sur l'application et qui sait corriger automatiquement les fichiers uploader
+[27/09/2025, 22:30:37] Festimos: et en deuxième phase on peut offrir à tes clients une interface de chat où ils peuvent interroger leurs base de données de manières plus humaines et personnaliser
+[27/09/2025, 22:30:39] Omer: Tu proposes ça aussi?
+[27/09/2025, 22:31:18] Festimos: totalement, j'ai fait de l'ia pendant mes années de lycée, tout ce qui a de LLM me parle bien
+[27/09/2025, 22:31:42] Omer: Je ne savais pas
+[27/09/2025, 22:32:01] Omer: Je notes ça et te reviendrai
+[27/09/2025, 22:32:26] Festimos: d'accord, super
+[27/09/2025, 22:33:05] Festimos: pour travailler dessus, j'aurais juste besoin d'une vidéo tutoriel si t'en propose sur finger, un manuel complet dessus et forcément une license de finger pour les tests
+[27/09/2025, 22:33:07] Omer: Je me rappelle d une interface d’accès au prompt que tu m’avais montré à l’époque
+[27/09/2025, 22:33:15] Festimos: c'est ça, oui
+[27/09/2025, 22:33:29] Festimos: après j'en ai fait un outil scolaire, pendant mes années de lycée il avait 400 utilisateurs
+[27/09/2025, 22:33:49] Festimos: et c'était en application mobile, ça générait des flashcards, des cartes mentales, des graphiques rien qu'avec les notes de cours
+[27/09/2025, 22:34:03] Omer: C’est tres cool. Le budget pourrait être de combien?
+[27/09/2025, 22:34:23] Omer: Eh ben, j ai raté des épisodes
+[27/09/2025, 22:34:46] Omer: C’est un produit commercial ça
+[27/09/2025, 22:36:16] Festimos: ça dépends vraiment de la taille de tout ce qui a à faire, mais comment j'imagine tout les modules de finger (je pense +20), j'estime une fourchette large de 5000$ à 15000$ pour le développement
+[27/09/2025, 22:36:42] Omer: Reasonnable
+[27/09/2025, 22:37:56] Festimos: oui oui, juste l'app store n'appréciait pas que le monétiser hors de l'application (je le faisais en cash auprès de mes collègues 😅) et il y avait un bouton qui permettait de me contacter pour
+[27/09/2025, 22:38:09] Festimos: mais il était apprécié durant la durée d'utilisation
+[27/09/2025, 22:38:25] Festimos: content que le prix te plaise
+[27/09/2025, 22:38:36] Festimos: ça serait super qu'on travaille dessus
+[27/09/2025, 22:38:45] Omer: Really pourquoi?
+[27/09/2025, 22:39:23] Omer: Tu as raison. Le temps pour moi de mettre toute la doc en place avec la nouvelle version 12
+[27/09/2025, 22:39:56] Omer: Je crois que tu ne devrais pas l’abandonner
+[27/09/2025, 22:40:58] Festimos: pourquoi j'encaissais en cash ? parce que pour faire les paiements via l'app il fallait un compte business avec l'app store et à l'époque en rdc ce n'était pas possible
+[27/09/2025, 22:41:39] Festimos: et l'app store (tout comme le play store) pour les transactions de produit virtuel force le passage par leurs solutions de paiement
+[27/09/2025, 22:41:53] Omer: Pourquoi App Store ne te le permettait pas
+[27/09/2025, 22:42:02] Festimos: super, dès que tu l'as on peut travailler dessus. elle sort quand la version 12
+[27/09/2025, 22:42:54] Festimos: ils ne le permettent toujours pas d'ailleurs, c'est pour ça que ce n'est pas possible de payer l'abonnement netflix depuis l'application sur iphone, il faut aller sur son navigateur
+c'est une grosse source de revenu pour eux, ils prennent 30% de commission sur les paiements IAP (in app purchase)
+[27/09/2025, 22:42:58] Omer: Je comprends ‎<This message was edited>
+[27/09/2025, 22:43:41] Festimos: mais tout de suite par exemple, j'ai une LLC américaine enregistré au Delaware, donc ça ne devrait pas poser de soucis
+[27/09/2025, 22:43:43] Omer: Officiellement en décembre, mais 4 clients sont dessus
+[27/09/2025, 22:43:48] Festimos: avec un compte Stripe et Mercury
+[27/09/2025, 22:43:52] Festimos: ah ok, mais super
+[27/09/2025, 22:44:12] Festimos: mais si tu veux, on peut déjà travailler sur la conversion automatique de document au format finger
+[27/09/2025, 22:44:28] Omer: La mienne est enregistrée à delaware
+[27/09/2025, 22:45:19] Festimos: oui, beaucoup le font parce qu'ils n'y a pas d'imposition sur les activités hors du delaware ‎<This message was edited>
+[27/09/2025, 22:46:58] Omer: Yeahhhhh
+[27/09/2025, 22:47:37] Festimos: et pour les non-résidents c'est super pratique
+[27/09/2025, 22:48:01] Festimos: il n'y a pas d'imposition sur les activités hors usa tout court et ça c'est super
+[27/09/2025, 22:48:39] Festimos: et ma résidence fiscale même si en théorie elle est en belgique, en pratique tout le monde la considère au congo vu mon statut d'étudiant (donc temporaire) du coup je n'ai pas d'imposition tout court
+[27/09/2025, 22:50:58] Omer: Les américains ils ont une approche cool de business
+[27/09/2025, 22:51:53] Omer: C’est très cool
+[27/09/2025, 22:52:19] Festimos: super cool, c'est magnifique ce qu'ils font
+[27/09/2025, 22:52:21] Festimos: yeah
+[27/09/2025, 22:58:33] Omer: Eh oui
+[27/09/2025, 22:59:31] Festimos: mais ça te dirait, qu'on travaille déjà sur la correction des fichiers au format finger ?
+[27/09/2025, 23:01:13] Omer: Ça m interesse. Généralement ce sont des erreurs de format de dates…. La partie que je veux vraiment c’est l utilisation dans sa globalité
+[27/09/2025, 23:03:32] Festimos: ok, je vois, du coup on mets le tout dans la version 12 ?
+[27/09/2025, 23:15:10] Omer: Exact
+[27/09/2025, 23:22:54] Festimos: Super
+[02/12/2025, 14:12:50] Festimos: Hello Omer
+[02/12/2025, 14:12:52] Festimos: Comment ça va ?
+[02/12/2025, 16:26:54] Omer: Salut man, ça va et toi
+[03/12/2025, 09:00:19] Festimos: Ça va super
+[03/12/2025, 09:00:42] Festimos: Tout se passe bien de ton côté ? T’es toujours à Kinshasa ?
+[03/12/2025, 09:10:36] Omer: Dieu fait grâce et toi
+[03/12/2025, 09:10:42] Omer: Je suis a Kinshasa
+[03/12/2025, 09:10:54] Festimos: De même
+[03/12/2025, 09:10:59] Festimos: Super
+[03/12/2025, 09:11:45] Festimos: Et ton équipe a bien avancé sur la version 12 de finger ?
+[03/12/2025, 09:24:01] Omer: Trop busy entrain de finaliser le module de la facture Normalisée
+[03/12/2025, 11:12:38] Festimos: Ah ok, j’imagine
+[03/12/2025, 11:12:45] Festimos: Mais bon courage pour le développement surtout
+[03/12/2025, 11:19:08] Omer: Ça va aller
+[03/12/2025, 11:19:16] Omer: J avais une question?
+[03/12/2025, 11:19:19] Omer: Tu es libre
+[03/12/2025, 11:21:34] Festimos: Oui oui je suis libre
+[03/12/2025, 11:32:38] Omer: ‎Missed voice call  ‎Tap to call back
+[03/12/2025, 11:33:08] Festimos: ‎Voice call  ‎9 min
+‎[03/12/2025, 11:43:05] Festimos: Facture_37160_Refreshment - Kenya Embassy DRC Event.pdf • ‎3 pages ‎document omitted
+[03/12/2025, 11:44:26] Omer: 🙏🙏🙏
+[25/12/2025, 17:17:46] Festimos: Joyeux Noël et passe de très bonnes fêtes Omer !
+[25/12/2025, 17:27:45] Omer: Merry Christmas Godwin… keep shining
+[25/02/2026, 11:56:19] Omer: Happy birthday Godwin. Best wishes to you
+[30/06/2026, 17:00:55] Festimos: Hello Omer, comment ça va ?
+[30/06/2026, 17:26:46] Omer: Salut Man, Dieu fait grâce et toi
+[30/06/2026, 17:26:51] Omer: Ça se passe bien??
+[30/06/2026, 17:30:27] Festimos: Oui oui tout se passe bien de mon côté
+[30/06/2026, 17:30:56] Festimos: Le lancement de la version 12 de finger c’était bien passé?
+[30/06/2026, 18:05:08] Omer: En cours de validation, j ai deja mis 2 clients dessus
+[30/06/2026, 21:34:47] Festimos: Super
+[30/06/2026, 21:35:08] Festimos: Plus tôt l’an passé on avait parlé d’intégrer de l’ia là dessus ça t’intéresse toujours ?
+[30/06/2026, 22:13:27] Omer: Oui, je dois me degager un peu
+[30/06/2026, 22:21:23] Festimos: Super
+[30/06/2026, 22:21:46] Festimos: T’y pensais pour le support ? Ou aussi pour l’analyse des donnés de tes clients ?
+[30/06/2026, 22:29:35] Omer: Et les 2.
+[30/06/2026, 22:31:26] Festimos: C’est intéressant ça sur l’analyse des donnés clients
+[30/06/2026, 22:31:47] Festimos: T’imagines ça pour donner quels genre de rapport ? Sur la santé financière? Sur de la prévision de stock ?
+[30/06/2026, 23:12:21] Omer: Santé financiere,
+[30/06/2026, 23:47:47] Festimos: Je vois
+[30/06/2026, 23:48:42] Festimos: Il y a une technologie qui marcherait bien pour ce genre d’usage c’est le function calling 
+C’est à dire que le LLM, l’ia en question, sait appeler des fonctions prédéfini 
+
+Et après on fait de la vérification mathématique sur les résultats
+[30/06/2026, 23:48:56] Festimos: C’est quand tu penses que t’as le temps pour qu’on parle de finger en appel ?
+[01/07/2026, 00:03:12] Omer: Disons le weekend
+[01/07/2026, 05:06:45] Festimos: Parfait, je te reviens demain pour te fixer une date
+[01/07/2026, 08:42:26] Omer: Cool
+[02/07/2026, 18:05:43] Festimos: Salut Omer, comment ça va ?
+[02/07/2026, 18:06:02] Festimos: Pour dimanche en après midi heure de Kinshasa, t’es disponible?
+[02/07/2026, 18:08:25] Omer: Salut man, Dieu fait grâce. Dimanche pas possible, c’est l’anniversaire de mon Epouse
+[03/07/2026, 10:00:44] Festimos: Pas de soucis, joyeux anniversaire à elle 🙌🙌
+[03/07/2026, 10:01:22] Festimos: Sinon samedi t’as quoi comme disponibilités idéalement pour moi ça serait en soirée ou très tôt en matinée (8h heure de kinshasa)
+[03/07/2026, 10:01:29] Festimos: Sinon on remet ça à la semaine prochaine
+[03/07/2026, 10:20:22] Omer: On peut tenter
+[03/07/2026, 10:20:29] Omer: Merci beaucoup
+[03/07/2026, 10:43:59] Festimos: Le matin ?
+[03/07/2026, 10:46:32] Omer: Oui
+[03/07/2026, 16:37:03] Festimos: Parfait !
+[03/07/2026, 16:37:13] Festimos: Je t’envoie tout de suite un lien teams
+[03/07/2026, 16:41:42] Omer: Cool
+[03/07/2026, 16:47:18] Festimos: https://teams.microsoft.com/meet/31279967225668?p=ASPy6GAshoM4shM2Ga
+
+Meeting ID: 312 799 672 256 68
+Passcode: uu3Y8d7m
+[03/07/2026, 16:47:51] Festimos: Je vais te montrer aussi les intégrations IA que j’ai eu à faire et comment ça peut s’intégrer correctement a finger
+[03/07/2026, 16:48:18] Festimos: T’as des ressources ? Des vidéos démos ? Une version d’essai telechargeable ? Un manuel d’utilisation? ‎<This message was edited>
+[03/07/2026, 16:48:46] Festimos: Idéalement le manuel d’utilisation de la dernière version ça serait parfait si tu pouvais me l’envoyer
+[03/07/2026, 16:54:21] Omer: Je n ai pas encore eu le temps d’ecrire ca
+[03/07/2026, 16:56:18] Festimos: Ou un manuel d’utilisation d’une version précédente ?
+[03/07/2026, 17:04:10] Omer: Je t enverrai un draft
+[03/07/2026, 18:07:12] Festimos: Parfait
+[03/07/2026, 18:07:27] Festimos: Pour l’instant sans manuel t’as quelqu’un qui gère le support finger ?
+[03/07/2026, 18:30:36] Omer: Oui et c est tres intuitif
+[03/07/2026, 18:30:53] Omer: Il y a un pdf qu on utilise pour le training
+[03/07/2026, 19:42:35] Festimos: Super
+[03/07/2026, 19:42:47] Festimos: Je pourrais l’avoir?
+[03/07/2026, 19:53:15] Omer: Quand je serai à la maison
